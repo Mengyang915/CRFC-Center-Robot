@@ -45,7 +45,7 @@ Team: CRFC Robot Alpha (Yiheng Ji, Yiyuan Chen, Mengyang Liu, Haoyang Li)
 - Finished final repairs, driver practice, and packing for the 2026 CRFC Fall Combine.
 
 ## Week 11 — 2026 CRFC Fall Combine
-- Competed at the 2026 CRFC Fall Combine and qualified in Combine testing (passed safety inspection, Block & Tackle at 12.77 s, Strength Test at 45 lbs).
+- Competed at the 2026 CRFC Fall Combine and qualified in Combine testing (passed safety inspection, Block & Tackle at 12.77 s, Strength Test at 45 lbs). https://stats.thecrfc.org/combine-results
 - Using this robot as a working prototype to guide the next iteration and improve our Center Robot.
 - Issues noted for next steps:
   - Pushing force and traction (45 lbs) need to be strengthened for better competition performance.
