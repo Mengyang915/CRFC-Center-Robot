@@ -32,12 +32,12 @@ Team: CRFC Robot Alpha (Yiheng Ji, Yiyuan Chen, Mengyang Liu, Haoyang Li)
 - **Solution:** Adopted the basic starter-robot motor/drivetrain layout first so we could build and qualify the robot in time for the Fall Combine.
 - Bench-tested the ESP32, motor controller interface, and PS4 Bluetooth pairing.
 
-## Week 8 — New BOM & Top Snap CAD Design
-- Created a new Bill of Materials (BOM) and submitted the UE SECS Purchase Request Form: [New BOM](https://docs.google.com/spreadsheets/d/1ndT6WgQQA6YJ2aLo2wD7SfrB0anf2QIKU5oD5_XRA3o/edit).
+## Week 8 — Combine Prototype BOM & Top Snap CAD Design
+- Put together the revised Bill of Materials (BOM) for the Combine prototype build: [Combine Prototype BOM](https://docs.google.com/spreadsheets/d/1azHrjtE-r2KG5p4m5sjl5SMAeUanqQK8LJKhm-RWEC8/edit).
 - Designed the 3D CAD model for the top ball-snapping mechanism: [Top Snap CAD (`START_ROBOT_HOPPER_CLOSED.step`)](https://github.com/Mengyang915/CRFC-Center-Robot/blob/main/CAD/START_ROBOT_HOPPER_CLOSED.step).
 
 ## Week 9 — Robot Assembly & Integration
-- Assembled the chassis, installed the drivetrain, drive wheels, omni wheels, perimeter bumper, kill switch, and ESP32 electronics, and finished wiring.
+- Assembled the HDPE chassis, installed the starter drivetrain, wheels, perimeter bumper, kill switch, status LED strip, and ESP32 electronics, and finished wiring.
 - Integrated the top snapping mechanism and ran initial drive and control checks.
 
 ## Week 10 — Combine Preparation
@@ -45,9 +45,12 @@ Team: CRFC Robot Alpha (Yiheng Ji, Yiyuan Chen, Mengyang Liu, Haoyang Li)
 - Finished final repairs, driver practice, and packing for the 2026 CRFC Fall Combine.
 
 ## Week 11 — 2026 CRFC Fall Combine
-- Competed at the 2026 CRFC Fall Combine and qualified in Combine testing (passed safety inspection, Block & Tackle at 12.77 s, Strength Test at 45 lbs). https://stats.thecrfc.org/combine-results
-- Using this robot as a working prototype to guide the next iteration and improve our Center Robot.
-- Issues noted for next steps:
-  - Pushing force and traction (45 lbs) need to be strengthened for better competition performance.
-  - Observed the PS4 controller occasionally connecting to other nearby robots; need to lock the ESP32 to a dedicated controller MAC address and re-test.
-  - Continue refining and testing the ball-snapping mechanism.
+- Competed at the 2026 CRFC Fall Combine and qualified in Combine testing (passed safety inspection, Block & Tackle at 12.77 s, Strength Test at 45 lbs): [2026 Fall Combine Results](https://stats.thecrfc.org/combine-results).
+- Used this robot as a working prototype and recorded competition observations on pushing force, wireless pairing in a crowded venue, and ball-snapping performance.
+
+## Week 12 — Combine Future Plan for Improving & New BOM Submission
+- Reviewed our 2026 Fall Combine results and organized the future improvement plan for the next Center Robot iteration:
+  - **Drivetrain & Pushing Power:** Upgrade from the starter drivetrain (45 lbs in the Strength Test) to dual 24 V AmpFlow brushed motors, a RoboClaw 2×60A dual motor controller, 6S 22.2 V LiPo power, 6 in. HiGrip drive wheels, and 3 in. aluminum omni wheels to increase pushing force, traction, and turning agility.
+  - **PS4 Bluetooth Exclusive Pairing:** Fix the cross-pairing issue seen at the Combine (where the PS4 controller occasionally connected to nearby robots) by locking the ESP32 firmware to a dedicated controller MAC address and re-testing with multiple active controllers nearby.
+  - **Ball-Snapping Reliability:** Refine the top snapping geometry and actuator code so the football releases cleanly on the first button press without jiggling.
+- Submitted the upgraded Bill of Materials (BOM) and UE SECS Purchase Request Form for the improved Center Robot: [New BOM](https://docs.google.com/spreadsheets/d/1ndT6WgQQA6YJ2aLo2wD7SfrB0anf2QIKU5oD5_XRA3o/edit).
